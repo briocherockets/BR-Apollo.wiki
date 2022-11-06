@@ -36,15 +36,18 @@ SLA (Shape Texture)
 
 SLABottom (Shape Texture)
 ***
-![S-IVB_Aft](https://user-images.githubusercontent.com/104582866/199384111-41b7f521-d431-409d-b015-1f2a51e26806.png)
-
-S-IVB_Aft_Inter
-***
 ![Instrument_Unit](https://user-images.githubusercontent.com/104582866/199384112-a04d0e20-1f4b-48d0-b8d2-a4838986c242.png)
 
 Instrument_Unit
 ***
+![S-IVB_Text](https://user-images.githubusercontent.com/104582866/200184156-49ba515c-1576-4553-b346-76a8dd07e127.png)
 
+S-IVB_Text
+***
+![S-IVB_Aft](https://user-images.githubusercontent.com/104582866/199384111-41b7f521-d431-409d-b015-1f2a51e26806.png)
+
+S-IVB_Aft_Inter
+***
 **S-II**
 
 ![S-II_UNITED_STATES](https://user-images.githubusercontent.com/104582866/199385092-30a53fc7-1726-4711-86aa-f164f4d8ead5.png)
